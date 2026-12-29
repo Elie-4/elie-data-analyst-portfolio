@@ -1,4 +1,4 @@
-# Elie — Data Analyst Portfolio
+# Elie Tshimanga — Data Analyst Portfolio
 
 Welcome! This repository presents selected data analysis projects using **R, SQL, Excel, and Power BI**. The work demonstrates data cleaning, exploratory analysis, query design, KPI development, and communicating insights.
 

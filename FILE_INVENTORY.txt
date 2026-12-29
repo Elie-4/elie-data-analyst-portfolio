@@ -1,0 +1,17 @@
+Portfolio repository files currently committed:
+- README.md
+- .gitignore
+- 01_ebola_outbreak_analysis_R/README.md
+- 01_ebola_outbreak_analysis_R/analysis.R
+- 02_nyc_population_SQL/README.md
+- 02_nyc_population_SQL/analysis.sql
+- 02_nyc_population_SQL/data/nyc_2017_population.csv
+- 02_nyc_population_SQL/outputs/borough_population_analysis.csv
+- 03_world_indicators_PowerBI/README.md
+- 03_world_indicators_PowerBI/dashboard_build_guide.md
+- 03_world_indicators_PowerBI/data_dictionary.md
+- 03_world_indicators_PowerBI/measures.dax
+- 03_world_indicators_PowerBI/power_query_m.m
+- 03_world_indicators_PowerBI/outputs/data_profile.csv
+
+The larger Ebola and world-indicators CSV datasets are retained in the downloadable portfolio archive and still need to be uploaded to their respective data/ folders. The Power BI .pbix report is not included; it must be built in Power BI Desktop.

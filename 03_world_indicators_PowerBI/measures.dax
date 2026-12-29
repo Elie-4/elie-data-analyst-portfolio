@@ -1,0 +1,11 @@
+-- Create these measures in Power BI after loading the table as WorldIndicators.
+Total GDP = SUM(WorldIndicators[GDP])
+Total Population = SUM(WorldIndicators[Population_Total])
+Average Life Expectancy (Female) = AVERAGE(WorldIndicators[Life_Expectancy_Female])
+Average Life Expectancy (Male) = AVERAGE(WorldIndicators[Life_Expectancy_Male])
+Average Internet Usage = AVERAGE(WorldIndicators[Internet_Usage])
+Average Birth Rate = AVERAGE(WorldIndicators[Birth_Rate])
+Total CO2 Emissions = SUM(WorldIndicators[CO2_Emissions])
+GDP per Capita = DIVIDE([Total GDP], [Total Population])
+Female-Male Life Expectancy Gap = [Average Life Expectancy (Female)] - [Average Life Expectancy (Male)]
+Country Count = DISTINCTCOUNT(WorldIndicators[Country])

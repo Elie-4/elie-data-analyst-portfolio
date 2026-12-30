@@ -10,6 +10,12 @@ Root
 - README.md
 - analysis.R
 - data/ebola_data.csv
+- outputs/README.md
+- outputs/country_indicator_summary.csv
+- outputs/data_quality_report.csv
+- outputs/latest_reported_values.csv
+- figures/README.md
+- figures/cumulative_cases_trend.png
 
 02_nyc_population_SQL/
 - README.md
@@ -28,4 +34,4 @@ Root
 - data/world_indicators_clean.csv
 - outputs/data_profile.csv
 
-This inventory reflects files currently committed to the repository. The Ebola R script is included; generated analysis outputs are not currently listed in the repository.
+This inventory reflects files committed to the repository.

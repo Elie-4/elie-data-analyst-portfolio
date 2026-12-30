@@ -1,0 +1,224 @@
+Country,Indicator,records,minimum,maximum,average
+Sierra Leone,"Cumulative number of confirmed, probable and suspected Ebola cases",259,1026,14122,11596.247104247104
+Liberia,"Cumulative number of confirmed, probable and suspected Ebola cases",259,1378,10666,9491.92277992278
+Sierra Leone,Cumulative number of confirmed Ebola cases,259,935,8704,7883.671814671815
+Liberia,Cumulative number of suspected Ebola cases,258,369,5636,4697.658914728682
+Sierra Leone,Cumulative number of suspected Ebola cases,259,54,5131,3450.7953667953666
+Liberia,"Cumulative number of confirmed, probable and suspected Ebola deaths",259,694,4806,4245.598455598456
+Sierra Leone,"Cumulative number of confirmed, probable and suspected Ebola deaths",259,422,3955,3431.7915057915056
+Liberia,Cumulative number of confirmed Ebola deaths,19,225,3858,1406.3684210526317
+Guinea,"Cumulative number of confirmed, probable and suspected Ebola cases",259,648,3810,3297.7528957528957
+Sierra Leone,Cumulative number of confirmed Ebola deaths,257,380,3589,3104.9961089494163
+Guinea,Cumulative number of confirmed Ebola cases,259,482,3351,2894.293436293436
+Liberia,Cumulative number of confirmed Ebola cases,258,322,3153,2977.0503875968993
+Guinea,"Cumulative number of confirmed, probable and suspected Ebola deaths",259,430,2536,2174.011583011583
+Liberia,Cumulative number of probable Ebola cases,258,674,2106,1837.5387596899225
+Guinea,Cumulative number of confirmed Ebola deaths,257,287,2083,1794.5953307392997
+Liberia,"Number of confirmed, probable and suspected Ebola cases in the last 21 days",40,0,1707,390.375
+Sierra Leone,Number of confirmed Ebola cases in the last 21 days,59,0,1455,355.49152542372883
+Sierra Leone,"Number of confirmed, probable and suspected Ebola cases in the last 21 days",59,0,1455,371.7118644067797
+Sierra Leone,"Number of confirmed, probable and suspected Ebola cases in the last 7 days",2,454,1433,943.5
+Sierra Leone,Number of confirmed Ebola cases in the last 7 days,2,374,1187,780.5
+Liberia,"Number of confirmed, probable and suspected Ebola cases in the last 7 days",2,413,867,640
+Liberia,Cumulative number of probable Ebola deaths,15,301,803,578.2
+Liberia,"Number of confirmed, probable and suspected Ebola deaths in the last 21 days",3,54,758,478.3333333333333
+Liberia,Number of probable Ebola cases in the last 21 days,13,131,687,469.61538461538464
+Liberia,Number of suspected Ebola cases in the last 21 days,10,179,672,413.3
+Guinea,"Number of confirmed, probable and suspected Ebola cases in the last 7 days",2,109,666,387.5
+Liberia,Cumulative number of suspected Ebola deaths,15,168,661,395.26666666666665
+Liberia,Number of confirmed Ebola cases in the last 21 days,40,0,546,135.1
+Liberia,Number of suspected Ebola cases in the last 7 days,2,211,469,340
+Guinea,Cumulative number of probable Ebola cases,259,141,453,386.87644787644786
+Guinea,Cumulative number of probable Ebola deaths,257,141,453,388.3229571984436
+Guinea,"Number of confirmed, probable and suspected Ebola cases in the last 21 days",59,0,397,138.84745762711864
+Guinea,Number of confirmed Ebola cases in the last 21 days,59,0,374,129.52542372881356
+Liberia,Number of probable Ebola cases in the last 7 days,2,185,363,274
+Guinea,Number of confirmed Ebola cases in the last 7 days,2,106,332,219
+Liberia,Number of confirmed Ebola deaths in the last 21 days,3,16,330,199.66666666666666
+Sierra Leone,Cumulative number of probable Ebola cases,259,37,322,261.2239382239382
+Guinea,Cumulative number of suspected Ebola cases,259,0,316,16.575289575289574
+Guinea,Number of suspected Ebola cases in the last 7 days,2,0,315,157.5
+Sierra Leone,Number of suspected Ebola cases in the last 7 days,2,80,232,156
+Sierra Leone,Number of suspected Ebola cases in the last 21 days,10,19,220,91.8
+Liberia,Number of probable Ebola deaths in the last 21 days,3,24,218,147
+Liberia,Number of suspected Ebola deaths in the last 21 days,3,14,210,131.66666666666666
+Sierra Leone,Cumulative number of probable Ebola deaths,257,34,208,197.61089494163423
+Sierra Leone,Cumulative number of suspected Ebola deaths,257,8,158,144.17898832684824
+Guinea,"Number of confirmed, probable and suspected Ebola deaths in the last 21 days",3,8,155,100
+Sierra Leone,"Number of confirmed, probable and suspected Ebola deaths in the last 21 days",3,39,154,109.66666666666667
+Sierra Leone,Number of confirmed Ebola deaths in the last 21 days,3,35,148,103.33333333333333
+Guinea,Number of confirmed Ebola deaths in the last 21 days,3,8,120,81.66666666666667
+Guinea,Case fatality rate (CFR) of probable Ebola cases,4,99,100,99.75
+Guinea,Proportion of suspected Ebola cases that are from the last 7 days,2,0,100,50
+Nigeria,Case fatality rate (CFR) of probable Ebola cases,4,100,100,100
+Nigeria,Proportion of probable Ebola cases that are from the last 21 days,6,0,100,50
+Nigeria,Proportion of probable Ebola deaths that are from the last 21 days,3,0,100,66.66666666666667
+Nigeria,Proportion of suspected Ebola cases that are from the last 21 days,5,0,100,73.4
+Senegal,Proportion of confirmed Ebola cases that are from the last 21 days,4,100,100,100
+Senegal,"Proportion of confirmed, probable and suspected Ebola cases that are from the last 21 days",5,100,100,100
+Senegal,Proportion of probable Ebola cases that are from the last 21 days,4,0,100,25
+Senegal,Proportion of suspected Ebola cases that are from the last 21 days,4,0,100,50
+Sierra Leone,Case fatality rate (CFR) of probable Ebola cases,4,92,100,96
+Guinea,Proportion of suspected Ebola cases that are from the last 21 days,10,35,91,75.5
+Guinea,Number of suspected Ebola cases in the last 21 days,10,11,89,36.1
+Liberia,Case fatality rate (CFR) of confirmed Ebola cases,4,70,76,71.75
+Liberia,Proportion of suspected Ebola deaths that are from the last 21 days,3,8,71,48.666666666666664
+Liberia,Case fatality rate (CFR) of suspected Ebola cases,4,44,70,52.25
+Liberia,Proportion of confirmed Ebola cases that are from the last 21 days,10,7,69,48.5
+Nigeria,Proportion of confirmed Ebola deaths that are from the last 21 days,3,43,67,51
+Guinea,"Case fatality rate (CFR) of confirmed, probable and suspected Ebola cases",4,64,66,64.75
+Liberia,Proportion of suspected Ebola cases that are from the last 21 days,10,40,66,56.8
+Liberia,Proportion of confirmed Ebola deaths that are from the last 21 days,3,7,65,43.666666666666664
+Sierra Leone,Proportion of suspected Ebola cases that are from the last 21 days,10,35,65,55.5
+Liberia,"Proportion of confirmed, probable and suspected Ebola cases that are from the last 21 days",10,26,63,49.9
+Liberia,Proportion of probable Ebola cases that are from the last 21 days,10,24,63,45.7
+Liberia,"Proportion of confirmed, probable and suspected Ebola deaths that are from the last 21 days",3,8,62,42.333333333333336
+Guinea,Case fatality rate (CFR) of confirmed Ebola cases,4,58,60,59.25
+Liberia,"Case fatality rate (CFR) of confirmed, probable and suspected Ebola cases",4,50,58,54.25
+Nigeria,"Proportion of confirmed, probable and suspected Ebola deaths that are from the last 21 days",3,50,57,52.333333333333336
+Sierra Leone,Proportion of suspected Ebola deaths that are from the last 21 days,3,25,55,45
+Nigeria,"Proportion of confirmed, probable and suspected Ebola cases that are from the last 21 days",6,29,53,38.81666666666666
+Liberia,Proportion of probable Ebola deaths that are from the last 21 days,3,8,52,36.666666666666664
+Liberia,Case fatality rate (CFR) of probable Ebola cases,4,44,45,44.5
+Guinea,Proportion of confirmed Ebola cases that are from the last 21 days,10,24,43,32.5
+Sierra Leone,Case fatality rate (CFR) of confirmed Ebola cases,4,35,41,38
+Sierra Leone,"Case fatality rate (CFR) of confirmed, probable and suspected Ebola cases",4,35,41,38
+Sierra Leone,"Proportion of confirmed, probable and suspected Ebola cases that are from the last 21 days",10,32,41,38.3
+Liberia 2,"Cumulative number of confirmed, probable and suspected Ebola cases",105,4,40,6.752380952380952
+Nigeria,Case fatality rate (CFR) of confirmed Ebola cases,4,37,40,38.25
+Nigeria,Proportion of confirmed Ebola cases that are from the last 21 days,6,26,40,35.13333333333333
+Sierra Leone,Proportion of confirmed Ebola cases that are from the last 21 days,10,33,40,37.8
+Guinea,"Proportion of confirmed, probable and suspected Ebola cases that are from the last 21 days",10,23,39,30.8
+Nigeria,"Case fatality rate (CFR) of confirmed, probable and suspected Ebola cases",4,36,38,37.25
+Liberia 2,Cumulative number of suspected Ebola cases,1,37,37,37
+Guinea,Number of probable Ebola deaths in the last 21 days,3,0,35,18
+Guinea,"Proportion of confirmed, probable and suspected Ebola cases that are from the last 7 days",2,7,35,21
+Liberia,Number of confirmed Ebola cases in the last 7 days,2,17,35,26
+Guinea,Proportion of suspected Ebola deaths that are from the last 21 days,3,0,33,11
+Guinea,Proportion of confirmed Ebola deaths that are from the last 21 days,3,3,32,21.666666666666668
+Sierra Leone,Proportion of confirmed Ebola cases that are from the last 7 days,2,12,32,22
+Sierra Leone,Proportion of confirmed Ebola deaths that are from the last 21 days,3,9,32,23.333333333333332
+Sierra Leone,"Proportion of confirmed, probable and suspected Ebola deaths that are from the last 21 days",3,9,30,22.333333333333332
+Guinea,"Proportion of confirmed, probable and suspected Ebola deaths that are from the last 21 days",3,2,28,18.666666666666668
+Sierra Leone,"Proportion of confirmed, probable and suspected Ebola cases that are from the last 7 days",2,12,27,19.5
+Guinea,Proportion of confirmed Ebola cases that are from the last 7 days,2,8,24,16
+Liberia,Proportion of probable Ebola cases that are from the last 7 days,2,9,24,16.5
+Guinea,Proportion of probable Ebola deaths that are from the last 21 days,3,0,23,12
+Nigeria,"Cumulative number of confirmed, probable and suspected Ebola cases",255,19,22,20.019607843137255
+Guinea,Number of probable Ebola cases in the last 21 days,13,7,21,14.307692307692308
+Guinea,Number of probable Ebola cases in the last 7 days,2,3,19,11
+Liberia,Proportion of suspected Ebola cases that are from the last 7 days,2,13,19,16
+Nigeria,Cumulative number of confirmed Ebola cases,255,15,19,18.980392156862745
+Sierra Leone,Proportion of suspected Ebola cases that are from the last 7 days,2,18,19,18.5
+Sierra Leone,Case fatality rate (CFR) of suspected Ebola cases,4,9,15,12.5
+Sierra Leone,Number of probable Ebola cases in the last 21 days,13,0,14,3.076923076923077
+Sierra Leone,Number of probable Ebola cases in the last 7 days,2,0,14,7
+Guinea,Case fatality rate (CFR) of suspected Ebola cases,4,5,13,9.5
+Guinea,Proportion of probable Ebola cases that are from the last 21 days,10,5,13,9.8
+Liberia,"Proportion of confirmed, probable and suspected Ebola cases that are from the last 7 days",2,9,13,11
+Sierra Leone,Proportion of probable Ebola cases that are from the last 21 days,10,0,11,1.9
+Guinea,Proportion of probable Ebola cases that are from the last 7 days,2,2,10,6
+Nigeria,"Number of confirmed, probable and suspected Ebola cases in the last 21 days",6,6,10,8
+Liberia 2,Cumulative number of confirmed Ebola cases,105,3,9,6.257142857142857
+Mali,"Cumulative number of confirmed, probable and suspected Ebola cases",239,1,8,7.803347280334728
+Nigeria,"Cumulative number of confirmed, probable and suspected Ebola deaths",255,7,8,7.996078431372549
+Sierra Leone,Proportion of probable Ebola deaths that are from the last 21 days,3,0,8,4.666666666666667
+Liberia 2,"Number of confirmed, probable and suspected Ebola cases in the last 21 days",20,0,7,1.3
+Mali,Cumulative number of confirmed Ebola cases,243,1,7,6.823045267489712
+Nigeria,Cumulative number of confirmed Ebola deaths,255,6,7,6.996078431372549
+Nigeria,Number of confirmed Ebola cases in the last 21 days,6,5,7,6.333333333333333
+Liberia 2,Number of confirmed Ebola cases in the last 21 days,20,0,6,1.2
+Mali,"Cumulative number of confirmed, probable and suspected Ebola deaths",243,1,6,5.872427983539095
+Sierra Leone,Number of suspected Ebola deaths in the last 21 days,3,2,6,4.666666666666667
+Guinea,Cumulative number of suspected Ebola deaths,40,0,5,1.125
+Guinea 2,"Cumulative number of confirmed, probable and suspected Ebola cases",1,5,5,5
+Guinea 2,"Number of confirmed, probable and suspected Ebola cases in the last 21 days",1,5,5,5
+Liberia 2,"Cumulative number of confirmed, probable and suspected Ebola deaths",105,1,5,2.085714285714286
+Mali,Cumulative number of confirmed Ebola deaths,9,1,5,2.3333333333333335
+Guinea 2,"Cumulative number of confirmed, probable and suspected Ebola deaths",1,4,4,4
+Liberia 2,Cumulative number of suspected Ebola deaths,1,4,4,4
+Nigeria,Number of confirmed Ebola deaths in the last 21 days,3,3,4,3.3333333333333335
+Nigeria,"Number of confirmed, probable and suspected Ebola deaths in the last 21 days",3,4,4,4
+Sierra Leone,Proportion of probable Ebola cases that are from the last 7 days,2,0,4,2
+United States of America,Cumulative number of confirmed Ebola cases,245,1,4,3.946938775510204
+United States of America,"Cumulative number of confirmed, probable and suspected Ebola cases",245,1,4,3.946938775510204
+Guinea 2,Cumulative number of probable Ebola cases,1,3,3,3
+Guinea 2,Cumulative number of probable Ebola deaths,1,3,3,3
+Guinea 2,Number of probable Ebola cases in the last 21 days,1,3,3,3
+Liberia 2,Cumulative number of confirmed Ebola deaths,105,1,3,2.0476190476190474
+Nigeria,Cumulative number of suspected Ebola cases,255,0,3,0.0392156862745098
+Nigeria,Number of suspected Ebola cases in the last 21 days,5,0,3,1.4
+Senegal,"Cumulative number of confirmed, probable and suspected Ebola cases",254,1,3,1.015748031496063
+Senegal,"Number of confirmed, probable and suspected Ebola cases in the last 21 days",5,1,3,1.8
+Sierra Leone,Number of probable Ebola deaths in the last 21 days,3,0,3,1.6666666666666667
+Guinea 2,Cumulative number of confirmed Ebola cases,1,2,2,2
+Guinea 2,Number of confirmed Ebola cases in the last 21 days,1,2,2,2
+Liberia,Proportion of confirmed Ebola cases that are from the last 7 days,2,1,2,1.5
+Mali,Cumulative number of probable Ebola cases,242,0,2,0.987603305785124
+Mali,Cumulative number of probable Ebola deaths,8,0,2,0.625
+Senegal,Cumulative number of suspected Ebola cases,253,0,2,0.015810276679841896
+Senegal,Number of suspected Ebola cases in the last 21 days,4,0,2,1
+Guinea,Number of suspected Ebola deaths in the last 21 days,3,0,1,0.3333333333333333
+Guinea 2,Cumulative number of confirmed Ebola deaths,1,1,1,1
+Italy,Cumulative number of confirmed Ebola cases,141,1,1,1
+Italy,"Cumulative number of confirmed, probable and suspected Ebola cases",141,1,1,1
+Liberia 2,Cumulative number of probable Ebola cases,71,0,1,0.2112676056338028
+Liberia 2,Number of probable Ebola cases in the last 21 days,2,1,1,1
+Mali,Cumulative number of suspected Ebola cases,242,0,1,0.004132231404958678
+Nigeria,Cumulative number of probable Ebola cases,255,1,1,1
+Nigeria,Cumulative number of probable Ebola deaths,255,1,1,1
+Nigeria,Number of probable Ebola cases in the last 21 days,6,0,1,0.5
+Nigeria,Number of probable Ebola deaths in the last 21 days,3,0,1,0.6666666666666666
+Senegal,Cumulative number of confirmed Ebola cases,254,1,1,1
+Senegal,Number of confirmed Ebola cases in the last 21 days,5,1,1,1
+Spain,Cumulative number of confirmed Ebola cases,243,1,1,1
+Spain,"Cumulative number of confirmed, probable and suspected Ebola cases",243,1,1,1
+United Kingdom,Cumulative number of confirmed Ebola cases,221,1,1,1
+United Kingdom,"Cumulative number of confirmed, probable and suspected Ebola cases",217,0,1,0.9907834101382489
+United States of America,Cumulative number of confirmed Ebola deaths,245,0,1,0.9877551020408163
+United States of America,"Cumulative number of confirmed, probable and suspected Ebola deaths",245,0,1,0.9877551020408163
+Guinea 2,Cumulative number of suspected Ebola cases,1,0,0,0
+Italy,Cumulative number of confirmed Ebola deaths,1,0,0,0
+Italy,"Cumulative number of confirmed, probable and suspected Ebola deaths",141,0,0,0
+Italy,Cumulative number of probable Ebola cases,141,0,0,0
+Italy,Cumulative number of probable Ebola deaths,1,0,0,0
+Italy,Cumulative number of suspected Ebola cases,141,0,0,0
+Italy,Cumulative number of suspected Ebola deaths,1,0,0,0
+Liberia 2,Cumulative number of probable Ebola deaths,1,0,0,0
+Mali,Cumulative number of suspected Ebola deaths,8,0,0,0
+Nigeria,Case fatality rate (CFR) of suspected Ebola cases,4,0,0,0
+Nigeria,Cumulative number of suspected Ebola deaths,255,0,0,0
+Nigeria,Number of suspected Ebola deaths in the last 21 days,3,0,0,0
+Nigeria,Proportion of suspected Ebola deaths that are from the last 21 days,1,0,0,0
+Senegal,Case fatality rate (CFR) of confirmed Ebola cases,3,0,0,0
+Senegal,"Case fatality rate (CFR) of confirmed, probable and suspected Ebola cases",3,0,0,0
+Senegal,Case fatality rate (CFR) of probable Ebola cases,2,0,0,0
+Senegal,Case fatality rate (CFR) of suspected Ebola cases,2,0,0,0
+Senegal,Cumulative number of confirmed Ebola deaths,254,0,0,0
+Senegal,"Cumulative number of confirmed, probable and suspected Ebola deaths",254,0,0,0
+Senegal,Cumulative number of probable Ebola cases,253,0,0,0
+Senegal,Cumulative number of probable Ebola deaths,253,0,0,0
+Senegal,Cumulative number of suspected Ebola deaths,253,0,0,0
+Senegal,Number of confirmed Ebola deaths in the last 21 days,2,0,0,0
+Senegal,"Number of confirmed, probable and suspected Ebola deaths in the last 21 days",2,0,0,0
+Senegal,Number of probable Ebola cases in the last 21 days,4,0,0,0
+Senegal,Number of probable Ebola deaths in the last 21 days,1,0,0,0
+Senegal,Number of suspected Ebola deaths in the last 21 days,1,0,0,0
+Senegal,Proportion of confirmed Ebola deaths that are from the last 21 days,1,0,0,0
+Senegal,"Proportion of confirmed, probable and suspected Ebola deaths that are from the last 21 days",1,0,0,0
+Spain,Cumulative number of confirmed Ebola deaths,243,0,0,0
+Spain,"Cumulative number of confirmed, probable and suspected Ebola deaths",243,0,0,0
+Spain,Cumulative number of probable Ebola cases,238,0,0,0
+Spain,Cumulative number of probable Ebola deaths,238,0,0,0
+Spain,Cumulative number of suspected Ebola cases,238,0,0,0
+Spain,Cumulative number of suspected Ebola deaths,238,0,0,0
+United Kingdom,Cumulative number of confirmed Ebola deaths,2,0,0,0
+United Kingdom,"Cumulative number of confirmed, probable and suspected Ebola deaths",221,0,0,0
+United Kingdom,Cumulative number of probable Ebola cases,221,0,0,0
+United Kingdom,Cumulative number of probable Ebola deaths,2,0,0,0
+United Kingdom,Cumulative number of suspected Ebola cases,221,0,0,0
+United Kingdom,Cumulative number of suspected Ebola deaths,2,0,0,0
+United States of America,Cumulative number of probable Ebola cases,238,0,0,0
+United States of America,Cumulative number of probable Ebola deaths,238,0,0,0
+United States of America,Cumulative number of suspected Ebola cases,238,0,0,0
+United States of America,Cumulative number of suspected Ebola deaths,238,0,0,0

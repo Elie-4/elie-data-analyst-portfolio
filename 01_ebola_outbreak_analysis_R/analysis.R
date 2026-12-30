@@ -9,23 +9,34 @@ library(scales)
 dir.create("outputs", showWarnings = FALSE)
 dir.create("figures", showWarnings = FALSE)
 
-ebola <- read_csv("data/ebola_data.csv", show_col_types = FALSE) %>%
+ebola <- read_csvraw_ebola <- read_csv("data/ebola_data.csv", show_col_types = FALSE) %>%
   mutate(
     Date = as.Date(Date),
     value = as.numeric(value),
     Indicator = str_squish(Indicator),
     Country = str_squish(Country)
-  ) %>%
-  filter(!is.na(Date), !is.na(value), !is.na(Country), !is.na(Indicator))
+  )
 
 quality_report <- tibble(
-  metric = c("rows_after_cleaning", "countries", "indicators",
-             "missing_dates", "missing_values", "duplicate_rows"),
-  value = c(nrow(ebola), n_distinct(ebola$Country),
-            n_distinct(ebola$Indicator), sum(is.na(ebola$Date)),
-            sum(is.na(ebola$value)),
-            sum(duplicated(ebola[c("Indicator","Country","Date","value")])))
+  metric = c("rows_in_source", "rows_after_cleaning", "countries",
+             "indicators", "missing_dates", "missing_values",
+             "duplicate_rows"),
+  value = c(
+    nrow(raw_ebola),
+    sum(complete.cases(raw_ebola[c("Date", "value", "Country", "Indicator")])),
+    n_distinct(raw_ebola$Country, na.rm = TRUE),
+    n_distinct(raw_ebola$Indicator, na.rm = TRUE),
+    sum(is.na(raw_ebola$Date)),
+    sum(is.na(raw_ebola$value)),
+    sum(duplicated(raw_ebola[c("Indicator", "Country", "Date", "value")]))
+  )
 )
+
+write_csv(quality_report, "outputs/data_quality_report.csv")
+
+ebola <- raw_ebola %>%
+  filter(!is.na(Date), !is.na(value),
+         !is.na(Country), !is.na(Indicator))
 write_csv(quality_report, "outputs/data_quality_report.csv")
 
 country_summary <- ebola %>%

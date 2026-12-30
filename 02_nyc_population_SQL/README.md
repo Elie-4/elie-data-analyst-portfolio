@@ -10,11 +10,16 @@ Use SQL to analyze the 2017 population figures for New York City's five boroughs
 - How does each borough compare with the average borough population?
 - Which boroughs have the largest and smallest populations?
 
+## Data and analysis files
+- Dataset: `data/nyc_2017_population.csv`
+- SQL script: `analysis.sql`
+- Exported query results: `outputs/borough_population_analysis.csv`
+
 ## Methods
-The project uses table creation, aggregation, sorting, calculated shares, and comparison queries. The dataset contains five borough-level records, so conclusions describe those five observations only.
+The SQL script demonstrates table creation, aggregation, ranking, calculated population shares, and comparison with the average borough population. The dataset contains five borough-level records, so conclusions describe those five observations only.
+
+## Running the analysis
+Create or load the `nyc_population` table from the CSV in a SQLite-compatible SQL environment, then run `analysis.sql`. The script includes the expected table structure and analysis queries.
 
 ## Tools
 SQL, CSV, aggregation, ranking, percentage calculations.
-
-## Project assets
-Add the SQL script and population CSV to this folder. Place query result exports in `outputs/`. The downloadable portfolio archive contains the prepared SQL script, dataset, and result file.

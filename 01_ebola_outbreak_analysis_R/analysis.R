@@ -8,8 +8,7 @@ library(scales)
 
 dir.create("outputs", showWarnings = FALSE)
 dir.create("figures", showWarnings = FALSE)
-
-ebola <- read_csvraw_ebola <- read_csv("data/ebola_data.csv", show_col_types = FALSE) %>%
+raw_ebola <- read_csv("data/ebola_data.csv", show_col_types = FALSE) %>%
   mutate(
     Date = as.Date(Date),
     value = as.numeric(value),

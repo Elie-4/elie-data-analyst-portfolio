@@ -23,3 +23,13 @@ Power BI Desktop, Power Query, DAX, CSV.
 
 ## Notes
 The report file is included in this repository. Confirm units and definitions in the source data before interpreting or comparing indicators. Ratio fields such as internet usage and health expenditure percentages should not be summed.
+## Dashboard Screenshots
+
+### 1. Global Population Analysis
+![Population Analysis](outputs/population_analysis.png)
+
+### 2. GDP Analysis
+![GDP Analysis](outputs/gdp_analysis.png)
+
+### 3. Internet Usage Analysis
+![Internet Usage Analysis](outputs/internet_usage_analysis.png)

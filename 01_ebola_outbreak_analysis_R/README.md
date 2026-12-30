@@ -4,20 +4,20 @@
 Explore Ebola-related public-health indicator data by country and reporting date, prepare consistent data for analysis, and summarize reported trends.
 
 ## Dataset
-The source dataset contains the fields `Indicator`, `Country`, `Date`, and `value`. The project materials prepared for this portfolio include a cleaned dataset and country/indicator summary outputs.
+The project dataset is stored at `data/ebola_data.csv`. The analysis script is `analysis.R`.
 
 ## Analysis workflow
-1. Inspect column types, missing values, and duplicate records.
-2. Standardize dates and numeric values.
+1. Inspect and clean the source data.
+2. Standardize dates, indicator names, country names, and numeric values.
 3. Summarize observations by country and indicator.
 4. Examine reporting trends over time.
 5. Review the latest available values by indicator and country.
 
-## Important interpretation note
+## Running the analysis
+Open this project folder as the working directory in R or RStudio, install the packages listed at the top of `analysis.R`, and run the script. It writes summary tables to `outputs/` and a trend chart to `figures/`.
+
+## Interpretation notes
 Indicators may represent cumulative totals, daily counts, or other measures. Do not add values across dates or combine different indicators unless their definitions support that operation. Missing reports should not automatically be interpreted as zero.
 
 ## Tools
-R, data wrangling, exploratory data analysis, CSV.
-
-## Project assets
-Add the R analysis script under this folder and place source data and reproducible outputs in `data/` and `outputs/`, respectively. The downloadable portfolio archive contains the prepared script, data, and outputs.
+R, tidyverse, lubridate, exploratory data analysis, CSV.

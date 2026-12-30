@@ -1,25 +1,34 @@
 # New York City Borough Population Analysis (SQL)
 
-## Objective
-Use SQL to analyze the 2017 population figures for New York City's five boroughs.
+## Project objective
+Analyze 2017 population figures for New York City's five boroughs using SQL to compare borough sizes and population shares.
 
-## Questions explored
-- What is the total population across the five boroughs?
-- How do boroughs rank by population?
-- What percentage of the total population lives in each borough?
-- How does each borough compare with the average borough population?
-- Which boroughs have the largest and smallest populations?
+## Dataset
+The project uses `data/nyc_2017_population.csv`, containing one population record for each of the five boroughs.
 
-## Data and analysis files
-- Dataset: `data/nyc_2017_population.csv`
-- SQL script: `analysis.sql`
-- Exported query results: `outputs/borough_population_analysis.csv`
+## Questions answered
+1. What is the combined population of the five boroughs?
+2. How do the boroughs rank from largest to smallest?
+3. What percentage of the combined population lives in each borough?
+4. How does each borough compare with the average borough population?
+5. Which borough has the largest population, and which has the smallest?
 
-## Methods
-The SQL script demonstrates table creation, aggregation, ranking, calculated population shares, and comparison with the average borough population. The dataset contains five borough-level records, so conclusions describe those five observations only.
+## Key findings
+- Combined population in the dataset: **8,622,698**.
+- Brooklyn is the most populated borough: **2,648,771**.
+- Staten Island is the least populated borough: **479,458**.
+- Population shares are calculated against the combined population and rounded to two decimal places.
 
-## Running the analysis
-Create or load the `nyc_population` table from the CSV in a SQLite-compatible SQL environment, then run `analysis.sql`. The script includes the expected table structure and analysis queries.
+## Project files
+- `analysis.sql` — complete, rerunnable SQLite script that creates and populates the table, then runs the five analyses.
+- `data/nyc_2017_population.csv` — source population data.
+- `outputs/borough_population_analysis.csv` — exported borough population-share results.
 
-## Tools
-SQL, CSV, aggregation, ranking, percentage calculations.
+## How to run
+Open the complete `analysis.sql` script in SQLite Online or another SQLite-compatible SQL client and run it. The script drops and recreates the `nyc_population` table, inserts the five borough records, and runs the analysis queries.
+
+## SQL skills demonstrated
+Table creation, data insertion, aggregation with `SUM` and `AVG`, window functions with `RANK`, subqueries, common table expressions (CTEs), joins, calculated percentages, sorting, and rounding.
+
+## Scope and interpretation
+This analysis covers the five borough-level records in the supplied 2017 dataset. Findings should be interpreted as comparisons within this dataset and year.

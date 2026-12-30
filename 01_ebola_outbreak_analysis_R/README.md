@@ -13,11 +13,18 @@ The project dataset is stored at `data/ebola_data.csv`. The analysis script is `
 4. Examine reporting trends over time.
 5. Review the latest available values by indicator and country.
 
+## Generated outputs
+Running `analysis.R` creates:
+- `outputs/data_quality_report.csv` — data-quality checks and findings.
+- `outputs/country_indicator_summary.csv` — summarized indicators by country.
+- `outputs/latest_reported_values.csv` — latest available reported values.
+- `figures/cumulative_cases_trend.png` — cumulative cases trend chart.
+
 ## Running the analysis
-Open this project folder as the working directory in R or RStudio, install the packages listed at the top of `analysis.R`, and run the script. It writes summary tables to `outputs/` and a trend chart to `figures/`.
+Open this project folder as the working directory in R or RStudio, install the packages listed at the top of `analysis.R`, and run `source("analysis.R")`.
 
 ## Interpretation notes
 Indicators may represent cumulative totals, daily counts, or other measures. Do not add values across dates or combine different indicators unless their definitions support that operation. Missing reports should not automatically be interpreted as zero.
 
 ## Tools
-R, tidyverse, lubridate, exploratory data analysis, CSV.
+R, tidyverse, lubridate, exploratory data analysis, CSV, data visualization.

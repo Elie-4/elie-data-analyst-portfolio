@@ -1,26 +1,25 @@
 # World Indicators Dashboard (Power BI)
 
 ## Objective
-Prepare a multi-country, multi-year indicators dataset for interactive analysis and dashboard reporting.
+Explore population, economic, health, and technology indicators across countries and regions using a three-page Power BI report.
 
-## Data
-The source workbook contains country and year information alongside economic, demographic, health, technology, and environmental indicators. A cleaned CSV and data dictionary are included in the prepared project materials.
+## Dashboard pages
+1. **Global Population Analysis** — country population comparisons, the ten most populated countries, and population by region.
+2. **Economic Analysis** — GDP by region, the ten countries with the highest GDP, and health expenditure as a percentage of GDP.
+3. **Internet Usage Analysis** — internet usage comparisons by country and by region.
 
-## Planned dashboard views
-- Country and regional comparisons
-- GDP and population trends
-- Health and development indicators
-- Internet access and technology measures
-- CO₂ and environmental indicators
-
-## Preparation and calculations
-The project materials include Power Query (M) preparation steps, suggested DAX measures, a data dictionary, and a dashboard build guide.
+## Project files
+- `World_Economic_Indicators_Dashboard.pbix` — finished Power BI report.
+- `data/world_indicators_source.csv` — source dataset.
+- `data/world_indicators_clean.csv` — prepared dataset.
+- `outputs/data_profile.csv` — dataset profile.
+- `data_dictionary.md` — descriptions of the dataset's fields.
+- `measures.dax` — example DAX measures.
+- `power_query_m.m` — Power Query M preparation example.
+- `dashboard_build_guide.md` — report design and validation notes.
 
 ## Tools
 Power BI Desktop, Power Query, DAX, CSV.
 
-## Deliverable status
-The prepared materials support building the report, but the finished Power BI `.pbix` file must be assembled and saved in Power BI Desktop before it can be presented as a completed dashboard.
-
-## Project assets
-Add the source/cleaned data under `data/`, M and DAX files in this folder, and the finished report when available. The downloadable portfolio archive contains these prepared assets.
+## Notes
+The report file is included in this repository. Confirm units and definitions in the source data before interpreting or comparing indicators. Ratio fields such as internet usage and health expenditure percentages should not be summed.

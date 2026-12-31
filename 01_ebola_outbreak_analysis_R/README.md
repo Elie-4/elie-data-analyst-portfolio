@@ -19,6 +19,7 @@ Running `analysis.R` creates:
 - `outputs/country_indicator_summary.csv` — summarized indicators by country.
 - `outputs/latest_reported_values.csv` — latest available reported values.
 - `figures/cumulative_cases_trend.png` — cumulative cases trend chart.
+- `figures/cumulative_deaths_trend.png` — cumulative deaths trend chart.
 
 ## Running the analysis
 Open this project folder as the working directory in R or RStudio, install the packages listed at the top of `analysis.R`, and run `source("analysis.R")`.
@@ -28,3 +29,11 @@ Indicators may represent cumulative totals, daily counts, or other measures. Do 
 
 ## Tools
 R, tidyverse, lubridate, exploratory data analysis, CSV, data visualization.
+
+## Charts
+
+### Cumulative Ebola Cases
+![Cumulative Ebola Cases](figures/cumulative_cases_trend.png)
+
+### Cumulative Ebola Deaths
+![Cumulative Ebola Deaths](figures/cumulative_deaths_trend.png)

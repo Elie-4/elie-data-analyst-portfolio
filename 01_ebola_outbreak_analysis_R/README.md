@@ -31,6 +31,7 @@ Indicators may represent cumulative totals, daily counts, or other measures. Do 
 R, tidyverse, lubridate, exploratory data analysis, CSV, data visualization.
 
 ## Charts
+The charts focus on Guinea, Liberia, and Sierra Leone, the three main countries affected during the 2014–2016 West Africa Ebola outbreak. Other country records remain included in the analysis summary outputs.
 
 ### Cumulative Ebola Cases
 ![Cumulative Ebola Cases](figures/cumulative_cases_trend.png)

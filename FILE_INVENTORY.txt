@@ -16,6 +16,7 @@ Root
 - outputs/latest_reported_values.csv
 - figures/README.md
 - figures/cumulative_cases_trend.png
+- figures/cumulative_deaths_trend.png
 
 02_nyc_population_SQL/
 - README.md
@@ -33,5 +34,8 @@ Root
 - data/world_indicators_source.csv
 - data/world_indicators_clean.csv
 - outputs/data_profile.csv
+- outputs/population_analysis.png
+- outputs/gdp_analysis.png
+- outputs/internet_usage_analysis.png
 
 This inventory reflects files committed to the repository.

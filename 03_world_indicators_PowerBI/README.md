@@ -5,7 +5,7 @@ Explore population, economic, health, and technology indicators across countries
 
 ## Dashboard pages
 1. **Global Population Analysis** — country population comparisons, the ten most populated countries, and population by region.
-2. **Economic Analysis** — GDP by region, the ten countries with the highest GDP, and health expenditure as a percentage of GDP. 
+2. **GDP Analysis** — GDP by region, the ten countries with the highest GDP, and health expenditure as a percentage of GDP. 
 3. **Internet Usage Analysis** — internet usage comparisons by country and by region.
 
 ## Project files
